@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cds.unistra.fr
+    Date: 2026-07-08T09:21:11 [V7.5.6]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-07-08T09:21:11">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cds.unistra.fr/viz-bin/votable?-source=J%2FA%2BA%2F686%2FA42%2Fmembers&amp;-out.max=unlimited&amp;Name=NGC_3292&amp;-out=Name&amp;-out=ID&amp;-out=GaiaDR3&amp;-out=inrt&amp;-out=Prob&amp;-out=RA_ICRS&amp;-out=DE_ICRS&amp;-out=GLON&amp;-out=GLAT&amp;-out=pmRA&amp;-out=e_pmRA&amp;-out=pmDE&amp;-out=e_pmDE&amp;-out=Plx&amp;-out=RUWE&amp;-out=Gmag&amp;-out=BPmag&amp;-out=RPmag&amp;-out=BP-RP&amp;-out=RV&amp;-out=Mass2.5&amp;-out=Mass16&amp;-out=Mass50&amp;-out=Mass84&amp;-out=Mass97.5&amp;-out=_RA.icrs&amp;-out=_DE.icrs">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.5.6">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_36860042" name="J/A+A/686/A42" type="results">
+  <DESCRIPTION>Improving the open cluster census. III. (Hunt+, 2024)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/a+a/686/a42">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/a+a/686/a42">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Hunt E.L.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2024A&amp;A...686A..42H">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="A&amp;A">    Journal name  </INFO>
+  <INFO name="original_date" value="2024">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/686/A42">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.36860042">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2024-11-21">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="H_2016.000" system="ICRS" epoch="2016.000"/>
+  <TABLE ID="J_A_A_686_A42_members" name="J/A+A/686/A42/members">
+    <DESCRIPTION>Member stars of clusters (table 2)</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="Name" ucd="meta.id.parent" datatype="char" arraysize="20*"><!-- ucd="ID_PARENT" -->
+      <DESCRIPTION>Main accepted cluster name</DESCRIPTION>
+      <LINK href="http://vizier.cds.unistra.fr/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/686/A42/members&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="ID" ucd="meta.id" datatype="short" width="4"><!-- ucd="ID_IDENTIFIER" -->
+      <DESCRIPTION>Internal cluster ID</DESCRIPTION>
+      <LINK href="http://vizier.cds.unistra.fr/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/A+A/686/A42/clusters&amp;ID=${ID}"/>
+    </FIELD>
+    <FIELD name="GaiaDR3" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Gaia DR3 source ID</DESCRIPTION>
+      <LINK href="http://vizier.cds.unistra.fr/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3&amp;Source=${GaiaDR3}"/>
+    </FIELD>
+    <FIELD name="inrt" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Flag indicating if cluster is within estimated King (1962AJ.....67..471K) tidal radius based on cluster profile</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Prob" ucd="stat.probability" datatype="double" width="21" precision="18"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Membership probability</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RA_ICRS" ucd="pos.eq.ra;meta.main" ref="H_2016.000" datatype="double" width="11" precision="8" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension of star (ICRS) at Ep=2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE_ICRS" ucd="pos.eq.dec;meta.main" ref="H_2016.000" datatype="double" width="11" precision="8" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination of star (ICRS) at Ep=2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GLON" ucd="pos.galactic.lon" datatype="double" width="11" precision="8" unit="deg"><!-- ucd="POS_GAL_LON" -->
+      <DESCRIPTION>Galactic longitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GLAT" ucd="pos.galactic.lat" datatype="double" width="11" precision="8" unit="deg"><!-- ucd="POS_GAL_LAT" -->
+      <DESCRIPTION>Galactic latitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRA" ucd="pos.pm;pos.eq.ra" ref="H_2016.000" datatype="double" width="14" precision="8" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>Mean proper motion in right ascension multiplied by cos(dec)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmRA" ucd="stat.error;pos.pm;pos.eq.ra" datatype="double" width="10" precision="8" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of pmRA</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmDE" ucd="pos.pm;pos.eq.dec" ref="H_2016.000" datatype="double" width="14" precision="8" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>Mean proper motion in declination</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmDE" ucd="stat.error;pos.pm;pos.eq.dec" datatype="double" width="10" precision="8" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of pmDE</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Plx" ucd="pos.parallax;stat.mean" datatype="double" width="13" precision="8" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>Mean parallax</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RUWE" ucd="stat.error" datatype="double" width="11" precision="8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Renormalised unit weight error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Gmag" ucd="phot.mag;em.opt" datatype="double" width="10" precision="6" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Mean G-band magnitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BPmag" ucd="phot.mag;em.opt.B" datatype="double" width="10" precision="6" unit="mag"><!-- ucd="PHOT_MAG_B" -->
+      <DESCRIPTION>Mean BP-band magnitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RPmag" ucd="phot.mag;em.opt.R" datatype="double" width="10" precision="6" unit="mag"><!-- ucd="PHOT_MAG_R" -->
+      <DESCRIPTION>Mean RP-band magnitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BP-RP" ucd="phot.color;em.opt.B;em.opt.R" datatype="double" width="10" precision="6" unit="mag"><!-- ucd="PHOT_CI_B-R" -->
+      <DESCRIPTION>BP-RP colour</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RV" ucd="phys.veloc;pos.heliocentric" datatype="double" width="12" precision="6" unit="km/s"><!-- ucd="VELOC_HC" -->
+      <DESCRIPTION>? Mean Gaia DR3 radial velocity</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Mass2.5" ucd="phys.mass" datatype="double" width="12" precision="8" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>? 2.5th percentile of stellar mass for this star, assuming star is single</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Mass16" ucd="phys.mass" datatype="double" width="12" precision="8" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>? 16th percentile of stellar mass for this star, assuming star is single</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Mass50" ucd="phys.mass" datatype="double" width="12" precision="8" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>? 50th percentile of stellar mass for this star, assuming star is single</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Mass84" ucd="phys.mass" datatype="double" width="12" precision="8" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>? 84th percentile of stellar mass for this star, assuming star is single</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Mass97.5" ucd="phys.mass" datatype="double" width="12" precision="8" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>? 97.5th percentile of stellar mass for this star, assuming star is single</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="_RA.icrs" ucd="pos.eq.ra" datatype="double" width="11" precision="8" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>Right ascension (ICRS) at Epoch=J2000, proper motions taken into account</DESCRIPTION>
+<!-- Right Ascension (ICRS, epoch 2000) computed by CDS -->
+
+    </FIELD>
+    <FIELD name="_DE.icrs" ucd="pos.eq.dec" datatype="double" width="11" precision="8" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>Declination (ICRS) at Epoch=J2000, proper motions taken into account</DESCRIPTION>
+<!-- Declination (ICRS, epoch 2000) computed by CDS -->
+
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8" type="hidden"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cds.unistra.fr/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/686/A42/members&amp;recno=${recno}"/>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>
